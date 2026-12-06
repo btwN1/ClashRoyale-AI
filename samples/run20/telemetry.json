@@ -1,0 +1,364 @@
+{
+ "generated": "2026-12-06T16:10:28Z",
+ "lines": 2489,
+ "frames": 0,
+ "frames_with_entities": 0,
+ "battles": 15,
+ "wins": 10,
+ "losses": 4,
+ "draws": 1,
+ "plays_total": 402,
+ "plays_per_battle": 26.8,
+ "late_ticks": {
+  "n": 445,
+  "median": 3,
+  "mean": 3.27,
+  "p90": 5,
+  "max": 7
+ },
+ "placement_tiles": {
+  "n": 446,
+  "median": 0.0,
+  "mean": 0.0,
+  "p90": 0.0,
+  "max": 0.0
+ },
+ "missed_turns": {
+  "n": 7,
+  "median": 1,
+  "mean": 1.29,
+  "p90": 1,
+  "max": 3
+ },
+ "frame_age_ms": {
+  "n": 445,
+  "median": 12,
+  "mean": 12.18,
+  "p90": 20,
+  "max": 27
+ },
+ "inference_ms": {
+  "n": 445,
+  "median": 32,
+  "mean": 34.53,
+  "p90": 43,
+  "max": 48
+ },
+ "tap_send_ms": {
+  "n": 445,
+  "median": 0,
+  "mean": 0.38,
+  "p90": 1,
+  "max": 2
+ },
+ "tap_to_issued_ticks": {
+  "n": 445,
+  "median": 5,
+  "mean": 5.27,
+  "p90": 7,
+  "max": 9
+ },
+ "battle_seconds": {
+  "n": 15,
+  "median": 180.6,
+  "mean": 192.69,
+  "p90": 212.2,
+  "max": 300.5
+ },
+ "by_archetype": {
+  "bait": {
+   "battles": 6,
+   "wins": 3,
+   "losses": 3,
+   "draws": 0,
+   "plays": 137,
+   "win_rate": 0.5,
+   "plays_per_battle": 22.83
+  },
+  "bridge_spam": {
+   "battles": 1,
+   "wins": 1,
+   "losses": 0,
+   "draws": 0,
+   "plays": 26,
+   "win_rate": 1.0,
+   "plays_per_battle": 26.0
+  },
+  "control": {
+   "battles": 4,
+   "wins": 3,
+   "losses": 0,
+   "draws": 1,
+   "plays": 132,
+   "win_rate": 0.75,
+   "plays_per_battle": 33.0
+  },
+  "cycle": {
+   "battles": 2,
+   "wins": 1,
+   "losses": 1,
+   "draws": 0,
+   "plays": 54,
+   "win_rate": 0.5,
+   "plays_per_battle": 27.0
+  },
+  "unknown": {
+   "battles": 2,
+   "wins": 2,
+   "losses": 0,
+   "draws": 0,
+   "plays": 53,
+   "win_rate": 1.0,
+   "plays_per_battle": 26.5
+  }
+ },
+ "cards_played": {
+  "Valkyrie": 36,
+  "Bats": 35,
+  "HogRider": 34,
+  "Skeletons": 18,
+  "Musketeer": 11,
+  "Rocket": 7,
+  "Freeze": 7,
+  "Tombstone": 3
+ },
+ "results": [
+  {
+   "t": 212.2,
+   "result_raw": "YOU WON - 1-0 on crowns in overtime",
+   "plays": 27,
+   "opponent_tag": null,
+   "opponent_deck": null,
+   "archetype": "unknown"
+  },
+  {
+   "t": 180.5,
+   "result_raw": "you lost - 1-0 on crowns at full time",
+   "plays": 25,
+   "opponent_tag": "#OPP01",
+   "opponent_deck": [
+    "Baby Dragon (evo)",
+    "Wizard (evo)",
+    "Bats",
+    "Skeleton Army (evo)",
+    "Witch",
+    "Barbarian Barrel",
+    "Royal Hogs",
+    "Mini P.E.K.K.A"
+   ],
+   "archetype": "bait"
+  },
+  {
+   "t": 180.5,
+   "result_raw": "you lost - 1-0 on crowns at full time",
+   "plays": 21,
+   "opponent_tag": "#OPP03",
+   "opponent_deck": [
+    "Wizard (evo)",
+    "Dark Prince",
+    "Barbarians",
+    "Witch",
+    "Skeleton Army",
+    "Dart Goblin",
+    "Hog Rider",
+    "Baby Dragon"
+   ],
+   "archetype": "bait"
+  },
+  {
+   "t": 180.6,
+   "result_raw": "you lost - 1-0 on crowns at full time",
+   "plays": 25,
+   "opponent_tag": "#OPP04",
+   "opponent_deck": [
+    "Valkyrie (evo)",
+    "Witch",
+    "Knight",
+    "Hog Rider",
+    "Minions",
+    "Fireball",
+    "Giant",
+    "Zap"
+   ],
+   "archetype": "cycle"
+  },
+  {
+   "t": 180.5,
+   "result_raw": "YOU WON - 1-0 on crowns at full time",
+   "plays": 28,
+   "opponent_tag": "#OPP05",
+   "opponent_deck": [
+    "Zap (evo)",
+    "Hog Rider",
+    "P.E.K.K.A",
+    "Fireball",
+    "Barbarians",
+    "Skeletons",
+    "Mini P.E.K.K.A",
+    "Arrows"
+   ],
+   "archetype": "control"
+  },
+  {
+   "t": 180.5,
+   "result_raw": "YOU WON - 2-0 on crowns at full time",
+   "plays": 23,
+   "opponent_tag": "#OPP06",
+   "opponent_deck": [
+    "Musketeer (evo)",
+    "Knight (evo)",
+    "Zap",
+    "Hog Rider",
+    "Cannon",
+    "Mini P.E.K.K.A",
+    "Witch",
+    "P.E.K.K.A"
+   ],
+   "archetype": "control"
+  },
+  {
+   "t": 180.5,
+   "result_raw": "you lost - 1-0 on crowns at full time",
+   "plays": 22,
+   "opponent_tag": "#OPP07",
+   "opponent_deck": [
+    "Barbarians (evo)",
+    "Archers",
+    "Valkyrie",
+    "Barbarian Hut",
+    "Mirror",
+    "Wizard",
+    "Mini P.E.K.K.A",
+    "Goblin Barrel"
+   ],
+   "archetype": "bait"
+  },
+  {
+   "t": 196.3,
+   "result_raw": "YOU WON - 1-0 on crowns in overtime",
+   "plays": 29,
+   "opponent_tag": "#OPP08",
+   "opponent_deck": [
+    "Hog Rider",
+    "Fireball",
+    "Ice Spirit",
+    "Giant Snowball",
+    "Musketeer",
+    "Ice Golem",
+    "Cannon",
+    "Skeletons"
+   ],
+   "archetype": "cycle"
+  },
+  {
+   "t": 180.6,
+   "result_raw": "YOU WON - 1-0 on crowns at full time",
+   "plays": 26,
+   "opponent_tag": "#OPP09",
+   "opponent_deck": [
+    "Battle Ram (evo)",
+    "Hog Rider",
+    "Witch",
+    "Arrows",
+    "Cannon",
+    "Valkyrie (evo)",
+    "Bats",
+    "Guards"
+   ],
+   "archetype": "bridge_spam"
+  },
+  {
+   "t": 182.2,
+   "result_raw": "YOU WON - 1-0 on crowns in overtime",
+   "plays": 21,
+   "opponent_tag": "#OPP10",
+   "opponent_deck": [
+    "P.E.K.K.A (evo)",
+    "Wizard",
+    "Tombstone",
+    "Giant Skeleton",
+    "Balloon",
+    "Rune Giant",
+    "Zap",
+    "Witch"
+   ],
+   "archetype": "control"
+  },
+  {
+   "t": 300.5,
+   "result_raw": "no winner yet (tiebreak) - 0-0 at the end of overtime (tiebreak on tower health)",
+   "plays": 60,
+   "opponent_tag": "#OPP11",
+   "opponent_deck": [
+    "P.E.K.K.A (evo)",
+    "Zap (evo)",
+    "Ice Spirit",
+    "Dart Goblin",
+    "Vines",
+    "Wizard",
+    "Battle Healer",
+    "Dark Prince"
+   ],
+   "archetype": "control"
+  },
+  {
+   "t": 180.5,
+   "result_raw": "YOU WON - 1-0 on crowns at full time",
+   "plays": 23,
+   "opponent_tag": "#OPP13",
+   "opponent_deck": [
+    "Goblin Gang",
+    "Archers",
+    "Minions",
+    "Royal Hogs",
+    "Bomber",
+    "Fire Spirit",
+    "Wizard",
+    "Battle Ram"
+   ],
+   "archetype": "bait"
+  },
+  {
+   "t": 180.6,
+   "result_raw": "YOU WON - 1-0 on crowns at full time",
+   "plays": 26,
+   "opponent_tag": null,
+   "opponent_deck": null,
+   "archetype": "unknown"
+  },
+  {
+   "t": 193.8,
+   "result_raw": "YOU WON - 1-0 on crowns in overtime",
+   "plays": 21,
+   "opponent_tag": "#OPP16",
+   "opponent_deck": [
+    "Knight",
+    "Archers",
+    "Skeletons",
+    "Zap",
+    "Fireball",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit"
+   ],
+   "archetype": "bait"
+  },
+  {
+   "t": 180.6,
+   "result_raw": "YOU WON - 2-0 on crowns at full time",
+   "plays": 25,
+   "opponent_tag": "#OPP18",
+   "opponent_deck": [
+    "Valkyrie (evo)",
+    "Mini P.E.K.K.A",
+    "Goblin Hut",
+    "Goblin Barrel",
+    "Hog Rider",
+    "Balloon",
+    "Mirror (evo)",
+    "Wizard"
+   ],
+   "archetype": "bait"
+  }
+ ]
+}

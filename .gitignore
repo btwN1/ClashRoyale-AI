@@ -1,0 +1,68 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Secrets and local configuration ---
+# never commit API tokens, activation keys or machine-specific paths
+cr_api_token.txt
+*token*.txt
+*.key
+*.pem
+.env
+.env.*
+secrets/
+keys/
+
+# --- Local runtime data ---
+# recorded sessions and scans belong outside the repo (or in a sanitised sample)
+telemetry/
+meta/
+!samples/telemetry/
+!samples/meta/
+eval/
+logs/
+*.log
+*.jsonl
+!samples/**/*.jsonl
+!samples/**/*.json
+frames/
+
+# --- Build artefacts and binaries ---
+# the local Windows build is distributed separately; do not commit it
+*.exe
+*.dll
+*.pyd
+*.spec
+build/
+dist/
+*.zip
+*.7z
+*.rar
+*.bin
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mpk
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Screenshots and personal media ---
+screenshots/
+*.png
+*.jpg
+*.jpeg
+!assets/**/*.svg

@@ -1,0 +1,493 @@
+{
+ "generated": "2026-12-06T10:31:11Z",
+ "players": 50,
+ "battles": 1107,
+ "archetypes": {
+  "bait": {
+   "games": 383,
+   "wins": 247,
+   "win_rate": 0.645
+  },
+  "beatdown": {
+   "games": 216,
+   "wins": 146,
+   "win_rate": 0.676
+  },
+  "cycle": {
+   "games": 207,
+   "wins": 135,
+   "win_rate": 0.652
+  },
+  "other": {
+   "games": 160,
+   "wins": 110,
+   "win_rate": 0.688
+  },
+  "siege": {
+   "games": 57,
+   "wins": 40,
+   "win_rate": 0.702
+  },
+  "bridge_spam": {
+   "games": 45,
+   "wins": 31,
+   "win_rate": 0.689
+  },
+  "control": {
+   "games": 39,
+   "wins": 28,
+   "win_rate": 0.718
+  }
+ },
+ "vs_archetypes": {
+  "bait": {
+   "games": 327,
+   "wins": 228,
+   "win_rate": 0.697
+  },
+  "cycle": {
+   "games": 206,
+   "wins": 138,
+   "win_rate": 0.67
+  },
+  "beatdown": {
+   "games": 173,
+   "wins": 104,
+   "win_rate": 0.601
+  },
+  "control": {
+   "games": 137,
+   "wins": 105,
+   "win_rate": 0.766
+  },
+  "bridge_spam": {
+   "games": 115,
+   "wins": 75,
+   "win_rate": 0.652
+  },
+  "other": {
+   "games": 86,
+   "wins": 45,
+   "win_rate": 0.523
+  },
+  "siege": {
+   "games": 61,
+   "wins": 41,
+   "win_rate": 0.672
+  },
+  "air": {
+   "games": 2,
+   "wins": 1,
+   "win_rate": 0.5
+  }
+ },
+ "cards": [
+  {
+   "card": "Knight",
+   "use": 442,
+   "use_rate": 0.399,
+   "win_rate": 0.672
+  },
+  {
+   "card": "Cannon",
+   "use": 387,
+   "use_rate": 0.35,
+   "win_rate": 0.664
+  },
+  {
+   "card": "Skeletons",
+   "use": 379,
+   "use_rate": 0.342,
+   "win_rate": 0.665
+  },
+  {
+   "card": "Arrows",
+   "use": 300,
+   "use_rate": 0.271,
+   "win_rate": 0.673
+  },
+  {
+   "card": "Princess",
+   "use": 238,
+   "use_rate": 0.215,
+   "win_rate": 0.647
+  },
+  {
+   "card": "Goblin Barrel",
+   "use": 231,
+   "use_rate": 0.209,
+   "win_rate": 0.645
+  },
+  {
+   "card": "Ice Spirit",
+   "use": 229,
+   "use_rate": 0.207,
+   "win_rate": 0.633
+  },
+  {
+   "card": "The Log",
+   "use": 228,
+   "use_rate": 0.206,
+   "win_rate": 0.671
+  },
+  {
+   "card": "Valkyrie",
+   "use": 228,
+   "use_rate": 0.206,
+   "win_rate": 0.662
+  },
+  {
+   "card": "Bomber",
+   "use": 220,
+   "use_rate": 0.199,
+   "win_rate": 0.7
+  },
+  {
+   "card": "Zap",
+   "use": 207,
+   "use_rate": 0.187,
+   "win_rate": 0.662
+  },
+  {
+   "card": "Minion Giant",
+   "use": 200,
+   "use_rate": 0.181,
+   "win_rate": 0.685
+  },
+  {
+   "card": "Barbarian Barrel",
+   "use": 194,
+   "use_rate": 0.175,
+   "win_rate": 0.665
+  },
+  {
+   "card": "Giant Snowball",
+   "use": 185,
+   "use_rate": 0.167,
+   "win_rate": 0.665
+  },
+  {
+   "card": "Lava Hound",
+   "use": 184,
+   "use_rate": 0.166,
+   "win_rate": 0.679
+  },
+  {
+   "card": "Ice Wizard",
+   "use": 182,
+   "use_rate": 0.164,
+   "win_rate": 0.654
+  },
+  {
+   "card": "Mother Witch",
+   "use": 169,
+   "use_rate": 0.153,
+   "win_rate": 0.692
+  },
+  {
+   "card": "Poison",
+   "use": 167,
+   "use_rate": 0.151,
+   "win_rate": 0.629
+  },
+  {
+   "card": "Elite Barbarians",
+   "use": 165,
+   "use_rate": 0.149,
+   "win_rate": 0.685
+  },
+  {
+   "card": "Dart Goblin",
+   "use": 164,
+   "use_rate": 0.148,
+   "win_rate": 0.64
+  },
+  {
+   "card": "Tesla",
+   "use": 162,
+   "use_rate": 0.146,
+   "win_rate": 0.636
+  },
+  {
+   "card": "Wall Breakers",
+   "use": 162,
+   "use_rate": 0.146,
+   "win_rate": 0.636
+  },
+  {
+   "card": "Bats",
+   "use": 154,
+   "use_rate": 0.139,
+   "win_rate": 0.675
+  },
+  {
+   "card": "Fireball",
+   "use": 153,
+   "use_rate": 0.138,
+   "win_rate": 0.673
+  },
+  {
+   "card": "Fire Spirit",
+   "use": 149,
+   "use_rate": 0.135,
+   "win_rate": 0.638
+  },
+  {
+   "card": "Lightning",
+   "use": 146,
+   "use_rate": 0.132,
+   "win_rate": 0.671
+  },
+  {
+   "card": "Goblin Drill",
+   "use": 141,
+   "use_rate": 0.127,
+   "win_rate": 0.638
+  },
+  {
+   "card": "Heal Spirit",
+   "use": 139,
+   "use_rate": 0.126,
+   "win_rate": 0.698
+  },
+  {
+   "card": "Berserker",
+   "use": 137,
+   "use_rate": 0.124,
+   "win_rate": 0.62
+  },
+  {
+   "card": "Miner",
+   "use": 115,
+   "use_rate": 0.104,
+   "win_rate": 0.661
+  }
+ ],
+ "decks": [
+  {
+   "cards": [
+    "Berserker",
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Princess",
+    "Valkyrie",
+    "Wall Breakers"
+   ],
+   "games": 101,
+   "wins": 68,
+   "players": 6
+  },
+  {
+   "cards": [
+    "Bomber",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Knight",
+    "Poison",
+    "Skeletons",
+    "Tesla"
+   ],
+   "games": 64,
+   "wins": 43,
+   "players": 5
+  },
+  {
+   "cards": [
+    "Barbarian Barrel",
+    "Bats",
+    "Cannon",
+    "Ice Wizard",
+    "Knight",
+    "Lightning",
+    "Minion Giant",
+    "Skeletons"
+   ],
+   "games": 62,
+   "wins": 39,
+   "players": 5
+  },
+  {
+   "cards": [
+    "Goblin Barrel",
+    "Goblin Gang",
+    "Ice Spirit",
+    "Inferno Tower",
+    "Knight",
+    "Princess",
+    "Rocket",
+    "The Log"
+   ],
+   "games": 59,
+   "wins": 39,
+   "players": 2
+  },
+  {
+   "cards": [
+    "Archers",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Heal Spirit",
+    "Knight",
+    "Monk",
+    "Rage",
+    "Three Musketeers"
+   ],
+   "games": 53,
+   "wins": 37,
+   "players": 2
+  },
+  {
+   "cards": [
+    "Cannon",
+    "Dart Goblin",
+    "Goblin Barrel",
+    "Ice Spirit",
+    "Princess",
+    "Skeleton Army",
+    "Valkyrie",
+    "Wall Breakers"
+   ],
+   "games": 53,
+   "wins": 33,
+   "players": 3
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Balloon",
+    "Barbarians",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Miner",
+    "Skeleton Dragons",
+    "Zap"
+   ],
+   "games": 50,
+   "wins": 33,
+   "players": 3
+  },
+  {
+   "cards": [
+    "Bats",
+    "Cannon",
+    "Ice Wizard",
+    "Knight",
+    "Lightning",
+    "Minion Giant",
+    "Skeletons",
+    "The Log"
+   ],
+   "games": 48,
+   "wins": 36,
+   "players": 3
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Elite Barbarians",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Mother Witch",
+    "Sparky",
+    "Zap"
+   ],
+   "games": 46,
+   "wins": 33,
+   "players": 2
+  },
+  {
+   "cards": [
+    "Bomber",
+    "Cannon",
+    "Fire Spirit",
+    "Giant Snowball",
+    "Goblin Drill",
+    "Knight",
+    "Poison",
+    "Skeletons"
+   ],
+   "games": 35,
+   "wins": 22,
+   "players": 6
+  },
+  {
+   "cards": [
+    "Baby Dragon",
+    "Barbarians",
+    "Fireball",
+    "Flying Machine",
+    "Lava Hound",
+    "Mega Minion",
+    "Tombstone",
+    "Zap"
+   ],
+   "games": 31,
+   "wins": 19,
+   "players": 3
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Elite Barbarians",
+    "Elixir Collector",
+    "Giant",
+    "Heal Spirit",
+    "Mini P.E.K.K.A",
+    "Rage",
+    "Witch"
+   ],
+   "games": 30,
+   "wins": 19,
+   "players": 1
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bowler",
+    "Goblin Gang",
+    "Miner",
+    "Minion Horde",
+    "Mortar",
+    "Mother Witch",
+    "Rascals"
+   ],
+   "games": 27,
+   "wins": 17,
+   "players": 2
+  },
+  {
+   "cards": [
+    "Balloon",
+    "Bomber",
+    "Fireball",
+    "Giant Snowball",
+    "Inferno Dragon",
+    "Lava Hound",
+    "Minions",
+    "Skeleton Army"
+   ],
+   "games": 26,
+   "wins": 19,
+   "players": 3
+  },
+  {
+   "cards": [
+    "Arrows",
+    "Bomber",
+    "Elite Barbarians",
+    "Golem",
+    "Mini P.E.K.K.A",
+    "Night Witch",
+    "Phoenix",
+    "Zap"
+   ],
+   "games": 25,
+   "wins": 17,
+   "players": 1
+  }
+ ]
+}
