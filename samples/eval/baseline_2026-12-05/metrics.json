@@ -1,0 +1,71 @@
+{
+  "lines": 466,
+  "battles": 3,
+  "wins": 2,
+  "losses": 1,
+  "draws": 0,
+  "win_rate": 0.6667,
+  "plays_total": 82,
+  "plays_per_battle": 27.33,
+  "late_plays": 83,
+  "late_share": 1.0122,
+  "late_ticks": {
+    "n": 83,
+    "median": 3,
+    "mean": 3.77,
+    "p90": 7,
+    "max": 8
+  },
+  "placement_tiles": {
+    "n": 83,
+    "median": 0.0,
+    "mean": 0.0,
+    "p90": 0.0,
+    "max": 0.0
+  },
+  "frame_age_ms": {
+    "n": 83,
+    "median": 14,
+    "mean": 13.35,
+    "p90": 21,
+    "max": 24
+  },
+  "inference_ms": {
+    "n": 83,
+    "median": 37,
+    "mean": 39.05,
+    "p90": 47,
+    "max": 58
+  },
+  "tap_send_ms": {
+    "n": 83,
+    "median": 0,
+    "mean": 0.61,
+    "p90": 2,
+    "max": 2
+  },
+  "tap_to_issued_ticks": {
+    "n": 83,
+    "median": 5,
+    "mean": 5.77,
+    "p90": 9,
+    "max": 10
+  },
+  "battle_list": [
+    {
+      "t": 187.6,
+      "result": "YOU WON",
+      "plays": 28
+    },
+    {
+      "t": 180.6,
+      "result": "you lost",
+      "plays": 25
+    },
+    {
+      "t": 201.6,
+      "result": "YOU WON",
+      "plays": 29
+    }
+  ]
+}
