@@ -21,6 +21,9 @@
     <a href="#how-it-works">How it works</a> ·
     <a href="docs/">Docs</a>
   </p>
+  <p>
+    <strong>Problems, cooperation, help:</strong> <a href="https://t.me/OGshizik">Telegram @OGshizik</a>
+  </p>
 </div>
 
 ---
