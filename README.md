@@ -30,7 +30,16 @@
 
 ## Quick start
 
-Four steps. No account, no key, no cloud server — everything runs on your PC.
+Four steps after a one-time MuMu setup. No account, no key, no cloud server — everything runs on your PC.
+
+**Before the first run, configure MuMu once:**
+
+1. **Root:** MuMu Player → **Device settings** → **Developer options** → enable **Root**.
+2. **Screen:** MuMu Player → **Display** → **Custom resolution** → width **900**, height **2000**, DPI **300**.
+3. Restart the emulator so both settings apply.
+
+> The build is tested with exactly this portrait frame (900 × 2000 at 300 DPI). Other sizes or DPI
+> can shift tap coordinates and the arena crop.
 
 | # | Step | What happens |
 |---|------|--------------|
@@ -48,7 +57,8 @@ Four steps. No account, no key, no cloud server — everything runs on your PC.
 
 > **Runtime note.** This repository is the open analytics, tooling and documentation layer.
 > The Windows build itself is distributed separately by the project author and is **not** hosted here
-> (see [NOTICE.md](NOTICE.md)). If you already have the build, the four steps above are all you need.
+> (see [NOTICE.md](NOTICE.md)). If you already have the build, the MuMu setup and the four steps
+> above are all you need.
 
 ---
 
@@ -261,6 +271,7 @@ See [docs/ROADMAP.md](docs/ROADMAP.md) and [docs/RESULTS.md](docs/RESULTS.md).
 | Symptom | Fix |
 |---|---|
 | `Start consoles` does nothing | Make sure MuMu is running and ADB is enabled; check `adb devices` shows `emulator-5554`. |
+| Taps land on the wrong tile | MuMu is not at **root on** + **900 × 2000, 300 DPI**. Fix both and restart the emulator. |
 | Console is up but `health=unresolved` | The bot has not seen the arena yet. Open Clash Royale to the main screen, then press Play. |
 | Autoplay stops after a battle | Set **Play again → Keep playing without stopping**. |
 | No opponent deck in the log | The API token is missing, expired, or not whitelisted for `45.79.218.79`. |

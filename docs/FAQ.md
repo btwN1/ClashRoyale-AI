@@ -9,6 +9,13 @@ cards by itself.
 For non-stop play choose **Play again → Keep playing without stopping**. Press **Stop** to finish
 the current battle and stop.
 
+### Why root and the 900 × 2000 screen?
+
+The build is tested with **root enabled** inside MuMu and a custom portrait screen of
+**900 × 2000 at 300 DPI**. Root lets ADB access the emulator reliably; the fixed frame keeps tap
+coordinates and the arena crop stable. Different sizes or DPI can shift taps, so change them back
+before reporting a placement bug.
+
 ### Do I need an account, key or subscription?
 
 No. The local free build runs without an account, activation key or cloud server. The optional
