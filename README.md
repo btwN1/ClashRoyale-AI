@@ -271,6 +271,7 @@ See [docs/ROADMAP.md](docs/ROADMAP.md) and [docs/RESULTS.md](docs/RESULTS.md).
 | Symptom | Fix |
 |---|---|
 | `Start consoles` does nothing | Make sure MuMu is running and ADB is enabled; check `adb devices` shows `emulator-5554`. |
+| `The battle is not played: the free version is not downloaded yet` | First run only: press **Download and play** on the Main tab, wait for 100%, then **Start consoles → Play**. Needs internet and about 1 GB free disk. |
 | Taps land on the wrong tile | MuMu is not at **root on** + **900 × 2000, 300 DPI**. Fix both and restart the emulator. |
 | Console is up but `health=unresolved` | The bot has not seen the arena yet. Open Clash Royale to the main screen, then press Play. |
 | Autoplay stops after a battle | Set **Play again → Keep playing without stopping**. |

@@ -9,6 +9,26 @@ cards by itself.
 For non-stop play choose **Play again → Keep playing without stopping**. Press **Stop** to finish
 the current battle and stop.
 
+### How do I report a problem or contact the author?
+
+Open an issue on GitHub, or message **[@OGshizik](https://t.me/OGshizik)** on Telegram for problems,
+cooperation or setup help. For bugs, include the battle log and your MuMu settings (root on,
+900 × 2000 at 300 DPI).
+
+### The battle is not played: "the free version is not downloaded yet"
+
+That is the first-run state, not a crash. The free model is **not bundled inside the exe** — it is a
+one-time download to `%LOCALAPPDATA%\Clash AI\local-model`:
+
+1. Open the **Main** tab and find **Play free: one download first**.
+2. Press **Download and play** and keep the window open until it reaches **100%**.
+3. Then press **Start consoles**, and **Play**.
+
+It needs internet and about 1 GB of free disk space (the model itself is ~100 MB, plus the runtime).
+If the download fails, free some space, check the connection and press **Try again**. If the button
+is missing entirely, the server is not offering the free model to that machine right now — restart
+the app and press **Check my Clash AI**.
+
 ### Why root and the 900 × 2000 screen?
 
 The build is tested with **root enabled** inside MuMu and a custom portrait screen of

@@ -91,6 +91,7 @@ Reports are written to `telemetry/run/report.md` and `telemetry/run/telemetry.js
 | Symptom | Cause / fix |
 |---|---|
 | `Start consoles` does nothing | MuMu is not running or ADB is off. Check `adb devices` shows `emulator-5554`. |
+| `The battle is not played: the free version is not downloaded yet` | The one-time model download has not finished. Main → **Download and play**, wait for 100%, then Start consoles → Play. |
 | Taps land on the wrong tile | MuMu must have root enabled and the screen at **900 × 2000, 300 DPI**; restart the emulator after changing them. |
 | `health=unresolved` | The console has not seen the arena. Bring Clash Royale to the main screen, then Play. |
 | `console not up` when polling | The app is still starting. The console usually listens ~30–90 s after launch. |

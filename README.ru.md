@@ -22,7 +22,7 @@
     <a href="docs/">Документация</a>
   </p>
   <p>
-    <strong>????????, ??????????????, ??????:</strong> <a href="https://t.me/OGshizik">Telegram @OGshizik</a>
+    <strong>Проблемы, сотрудничество, помощь:</strong> <a href="https://t.me/OGshizik">Telegram @OGshizik</a>
   </p>
 </div>
 
@@ -271,6 +271,7 @@ ClashRoyale-AI/
 | Симптом | Что делать |
 |---|---|
 | `Start consoles` ничего не делает | Проверьте, что MuMu запущен и ADB включён; `adb devices` должен показать `emulator-5554`. |
+| `The battle is not played: the free version is not downloaded yet` | Только при первом запуске: нажмите **Download and play** на вкладке Main, дождитесь 100%, затем **Start consoles → Play**. Нужны интернет и ~1 ГБ свободного места. |
 | Тапы попадают не в ту клетку | В MuMu не включён **root** или стоит не **900 × 2000, 300 DPI**. Исправьте и перезапустите эмулятор. |
 | Консоль поднялась, но `health=unresolved` | Бот ещё не увидел арену. Откройте главный экран Clash Royale и нажмите Play. |
 | Автоигра встала после боя | Включите **Play again → Keep playing without stopping**. |

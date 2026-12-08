@@ -13,7 +13,8 @@ Thanks for looking. The most useful contributions are **data and fixes**, not pr
 
 ## Reporting a bug
 
-Include:
+Open an issue, or message **[@OGshizik](https://t.me/OGshizik)** on Telegram for problems,
+cooperation or setup help. Include:
 
 1. what you did (Start consoles, Play, mode, emulator version);
 2. the relevant lines from the battle log (redact tags);
